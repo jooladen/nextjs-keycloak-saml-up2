@@ -1,0 +1,24 @@
+{
+  "users": {
+    "admin": {
+      "email": "admin@example.com",
+      "displayName": "관리자",
+      "pages": ["/dashboard", "/admin", "/reports"]
+    },
+    "testuser": {
+      "email": "testuser@example.com",
+      "displayName": "테스트 사용자",
+      "pages": ["/dashboard"]
+    },
+    "newuser": {
+      "email": "newuser@example.com",
+      "displayName": "신규 사용자",
+      "pages": ["/dashboard"]
+    },
+    "user": {
+      "email": "user@example.com",
+      "displayName": "일반 사용자",
+      "pages": ["/dashboard"]
+    }
+  }
+}
